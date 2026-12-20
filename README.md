@@ -31,6 +31,8 @@ Set the [`OTEL_CONFIG_FILE`] environment variable to a [file-based configuration
 initialize the SDK on startup. The `Globals` instances are registered, and all providers shut down automatically when
 the process exits. SDK self-diagnostic messages (e.g. export failures) are written to `error_log`.
 
+The parse cache is opt-in: set `OTEL_PHP_CONFIG_CACHE_FILE=/path/to/config.php` to cache the parsed file configuration.
+
 A good starting point is the official [`otel-getting-started.yaml`]:
 
 ```yaml
